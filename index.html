@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calixto Lopez - Obba Oriate</title>
+    <style>
+        :root {
+            --oro: #f1c40f;
+            --blanco: #ffffff;
+            --whatsapp: #25d366;
+            --vidrio: rgba(0, 0, 0, 0.75);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+        }
+
+        /* FONDO DE OSHUN */
+        .full-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.6)),
+                url('https://www.shutterstock.com/shutterstock/photos/2440735943/display_1500/stock-photo-image-representing-goddess-oshun-attract-wealth-and-prosperity-2440735943.jpg');
+            background-size: cover;
+            background-position: center top;
+            background-repeat: no-repeat;
+            z-index: -1;
+        }
+
+        .main-container {
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            max-width: 1400px;
+            padding: 20px;
+            gap: 20px;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        /* ESTILO DE LAS CAJAS */
+        .glass-box {
+            background: var(--vidrio);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8);
+            flex: 1;
+            min-width: 320px;
+            max-width: 400px;
+            color: #fff;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 3px solid var(--oro);
+            object-fit: cover;
+            margin: 0 auto 15px;
+            display: block;
+            box-shadow: 0 0 15px rgba(241, 196, 15, 0.4);
+        }
+
+        h1 {
+            font-size: 1.4rem;
+            text-align: center;
+            text-transform: uppercase;
+            color: var(--oro);
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        .year {
+            font-size: 3rem;
+            text-align: center;
+            font-weight: bold;
+            line-height: 1;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            color: var(--oro);
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            border-bottom: 1px solid rgba(241, 196, 15, 0.4);
+            margin: 15px 0 10px;
+            padding-bottom: 5px;
+            display: block;
+            font-weight: bold;
+        }
+
+        .info-list {
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .info-item {
+            margin-bottom: 10px;
+            padding-left: 12px;
+            border-left: 2px solid var(--oro);
+        }
+
+        .info-item strong {
+            color: var(--oro);
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .wa-button {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: var(--whatsapp);
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.5);
+            z-index: 100;
+        }
+
+        @media (max-width: 768px) {
+            .main-container {
+                padding-top: 40px;
+            }
+
+            .glass-box {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="full-bg"></div>
+
+    <div class="main-container">
+
+        <div class="glass-box">
+            <img src="https://i.ibb.co/hRcM3wg4/perfil-png.png" alt="Calixto Lopez" class="profile-img">
+            <span class="section-title">Consagrado</span>
+            <h1>Calixto Lopez<br>Oshun Garde</h1>
+            <div class="year">1991</div>
+
+            <span class="section-title">Linaje de Mayores</span>
+            <div class="info-list">
+                <div class="info-item"><strong>Padrino:</strong> Alexis Andueza (Baba Arabi)</div>
+                <div class="info-item"><strong>Oyubona:</strong> Ana Maria Pereira (Oshun Aina)</div>
+                <div class="info-item"><strong>Oriate:</strong> Hector Labadie (Oya Oñi)</div>
+            </div>
+        </div>
+
+        <div class="glass-box">
+            <span class="section-title">Perfil Religioso</span>
+            <h2 style="color: var(--oro); text-align: center; margin-bottom: 15px; font-size: 1.3rem;">OBBA ORIATE</h2>
+
+            <div class="info-list">
+                <div class="info-item">
+                    <strong>Especialista en Ceremonias</strong>
+                    Obba Oriate con amplio recorrido en el mundo religioso, dirigiendo ceremoniales de gran envergadura.
+                </div>
+
+                <div class="info-item">
+                    <strong>Dirección de Santo</strong>
+                    Experto en la conducción litúrgica de consagraciones de Kariosha y rituales mayores.
+                </div>
+
+                <div class="info-item">
+                    <strong>Dirección Religiosa</strong>
+                    Asesoría y guía integral en toda la rama de la Osha.
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-box">
+            <span class="section-title">Consagraciones Recibidas</span>
+            <div class="info-list">
+                <div class="info-item">
+                    <strong>San Lázaro & Pinaldo</strong>
+                    Entregado por: José Peñuela Gollo "Osha Nilu"
+                </div>
+                <div class="info-item">
+                    <strong>Dadda Agbñale</strong>
+                    Entregado por: Carlos Serrano "Oshun Aye Añá"
+                </div>
+            </div>
+
+            <p
+                style="text-align: center; font-style: italic; margin-top: 20px; color: #ccc; font-size: 0.8rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;">
+                "Que la bendición de Oshun siempre nos alcance."
+            </p>
+        </div>
+
+    </div>
+
+    <a href="https://wa.me/584128620995" class="wa-button" target="_blank">
+        <svg style="width:28px; fill:white" viewBox="0 0 448 512">
+            <path
+                d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.4 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-5.5-2.8-23.2-8.5-44.2-27.1-16.4-14.6-27.4-32.7-30.6-38.2-3.2-5.5-.3-8.5 2.4-11.2 2.5-2.6 5.5-6.5 8.3-9.8 2.8-3.2 3.7-5.5 5.5-9.3 1.9-3.7.9-6.9-.5-9.8-1.4-2.8-12.4-29.8-17-41-4.5-10.7-9.1-9.2-12.4-9.4l-10.6-.2c-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.2 5.8 23.5 9.2 31.5 11.8 13.3 4.2 25.4 3.6 35 2.2 10.7-1.5 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
+        </svg>
+    </a>
+
+</body>
+
+</html>
